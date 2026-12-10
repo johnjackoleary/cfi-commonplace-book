@@ -66,7 +66,7 @@ In general, any time^[This is really common advice, but Jack could not find a sp
 
 Certain fronts and atmospheric structures are more likely to cause icing conditions.
 
-Typically, ice only forms within a 2000'-3000' layer,^[From [Aircraft Icing: Everything You Ever Wanted to Know](https://www.youtube.com/watch?v=BNUekm12_xM)] so descending may help. (Climbing may also help, but also increases the risk of [[SLD]].) A key initial goal is to stop the accumulation.
+Typically, [[SLD]] ice only forms within a 2000'-3000' layer,^[From [Aircraft Icing: Everything You Ever Wanted to Know](https://www.youtube.com/watch?v=BNUekm12_xM), although other resources say ~4000'] so descending may help. (Climbing may also help, but also increases the risk of [[SLD]].) A key initial goal is to stop the accumulation.
 
 FInd image of band and send to Stella later
 
@@ -118,6 +118,8 @@ Aircraft certified for [[FIKI]] need to have specific tests completed. All equip
 - [[How to Properly Use an Icing Forecast]]
 - [[How and Why Carburetor Ice Forms]]
 - [Aircraft Icing: Everything You Ever Wanted to Know](https://www.youtube.com/watch?v=BNUekm12_xM)
+- [Aviation Weather Guide: Icing](https://aviationweather.gov/outreach/AWC%20Icing%20Flyer%202025.pdf)
+- [Airframe icing (from AU)](https://www.bom.gov.au/aviation/data/education/icing.pdf)
 - From [[Air Safety Institute]]
 	- [Beyond Proficient | IFR Series: Avoiding Icing](https://www.youtube.com/watch?v=gOUkAq8oWy0)
 	- [[Trapped In Ice]]

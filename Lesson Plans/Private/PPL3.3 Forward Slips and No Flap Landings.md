@@ -40,7 +40,8 @@ Multiple flights to practice this maneuver frequently
 	5. Adjust bank to maintain runway centerline
 	6. Transition from forward slip to side slip (or no slip) before landing flare
 	7. Beware of excessive sink rate due to forward slip. Keep enough airspeed to round out and flare.
-3. Common errors
+3. Prepping passengers
+4. Common errors
 	1. Speed control during the slip
 	2. Failure to maintain stable forward slip, allowing bank and heading to wander
 	3. Failure to track the extended centerline
@@ -57,6 +58,8 @@ Multiple flights to practice this maneuver frequently
 3. Landing attitude will be nose higher than normal to maintain same landing airspeed
 4. > [!tip] More tips on no-flap landings can be found in [this article](https://www.boldmethod.com/blog/learn-to-fly/manuevers/how-to-fly-a-no-flap-landing-pattern-through-touchdown/) from [[Bold Method]]
 5. Approach speeds
+	1. Use normal approach speeds per leg
+	2. 
 
 > [!maneuver]- 3D Visualizer: No Flap Landing
 > <iframe src="https://maneuvers.cfijack.com/embed/m/no-flap-landing" width="100%" height="520" style="border:0;border-radius:12px"></iframe>

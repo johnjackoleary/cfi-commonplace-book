@@ -13,7 +13,7 @@ So, the instrument pilot must develop a habit of continuously scanning the inst
 **Resources:** Flight Deck Poster/Diagram ([Sporty's](https://www.sportys.com/cessna-172r-cockpit-poster.html) or from [[Rectangular Scan.jpeg|IFH]])
 **Schedule:** Ground 1.0 hr, Sim/Flight 0.5 hr
 
-Depends on recall from PPL
+*Depends on recall from PPL
 
 > [!note] 
 > Can often be completed at the same time as [[IRA1.1 Introduction and Roadmap]].
