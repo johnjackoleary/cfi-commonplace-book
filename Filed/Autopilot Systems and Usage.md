@@ -35,7 +35,7 @@ aliases:
 	2. HDG
 	3. VS, FLC, ALT, VNV
 	4. NAV
-	5. APP, BC
+	5. APP/APR, BC
 
 ## Autopilot Risks
 1. Complacency
