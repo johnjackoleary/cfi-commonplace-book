@@ -85,8 +85,9 @@ The pattern is so important that, at first, we won't even try to land. We'll pra
 	4. [[Two Most Important Things in Aviation]]
 	5. Descending when tower delays base turn
 	6. Turning with traffic ahead on final
-	7. How to tell where you're gliding to
-	8. "[[High, Low? Fast, Slow?]]"
+	7. Keep turning until the runway shows up (it'll almost always be either a 90° angle to you, which is visible, or more if your crabbing, so just keep turning until you see it)
+	8. How to tell where you're gliding to
+	9. "[[High, Low? Fast, Slow?]]"
 8. [[Palo Alto Airport|Palo Alto]] specifics worth knowing
 	1. Pattern altitude: 800' on east side, 1000' on west side
 	2. Entering Pattern
