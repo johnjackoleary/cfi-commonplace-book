@@ -14,12 +14,14 @@ Although it's extremely unlikely, pilots constantly consider the possibility of 
 **Builds On:** [[PPL3.2 Normal and Crosswind Approaches and Landings]], [[PPL3.3 Forward Slips and No Flap Landings]]
 **Schedule:** Ground 1.0 hr, Flight 2.0 hr
 
-Frequent practice on multiple flights
+*Frequent practice on multiple flights
 
 ### Lesson Elements
 
 > [!maneuver]- 3D Visualizer: Engine Failure at Altitude
 > <iframe src="https://maneuvers.cfijack.com/embed/m/engine-failure-at-altitude" width="100%" height="520" style="border:0;border-radius:12px"></iframe>
+
+Consider text to voice for callouts
 
 > [!maneuver]- 3D Visualizer: Engine Failure from Key Position
 > <iframe src="https://maneuvers.cfijack.com/embed/m/engine-failure-from-key-position" width="100%" height="520" style="border:0;border-radius:12px"></iframe>

@@ -48,5 +48,15 @@
       ],
       "key": "P"
     }
+  ],
+  "obsidian-text-format:wrapper:underline": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod",
+        "Shift"
+      ],
+      "key": "U"
+    }
   ]
 }

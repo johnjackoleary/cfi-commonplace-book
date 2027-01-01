@@ -34,7 +34,7 @@ You're nearly ready to solo! In this lesson we'll identify any remaining areas t
 	2. "Student pilot" identification in radio calls ([[AIM 4-2]])
 	3. Relevant club [Member Regulations](https://drive.google.com/file/d/1Zxewqo7KH_DsAWhA1LZakYTMX6P8WM0N/view?usp=sharing)
 5. Logging Solo Flight Time - [[FAR 61.51 Pilot Logbooks]]
-   > [!quote] 
+   > [!quote] From [14 CFR 61.51(e)(4)https://www.ecfr.gov/current/title-14/part-61/section-61.51#p-61.51(e)(4)]()
    > A student pilot may log pilot-in-command time when the student pilot (i) Is the sole occupant of the aircraft; (ii) Has a solo flight endorsement as required under [[FAR 61.87 Student Solo Reqs|FAR 61.87]]; and (iii) Is undergoing training for a pilot certificate or rating.
 
 ### Completion Standards
@@ -46,7 +46,10 @@ Client has completed pre-solo knowledge test and received all necessary endorsem
 
 ### Required Homework
 - [ ] Read relevant part 61 FARs
-- [ ] Read relevant part 91 FARs
+	- [ ] Basically the parts 
+- [ ] Read relevant [[part 91]] FARs
+	- [ ] [[Part 91 Regulatory Review Assignment]] might be too much
+	- [ ] [[Suggested Study List by Certificate]]
 - [ ] Read Member Regulations, if applicable
 - [ ] Read [[POH]] Section 7, 8
 - [ ] Schedule Solo Phase Check
@@ -57,6 +60,5 @@ Client has completed pre-solo knowledge test and received all necessary endorsem
 - [ ] Review [[POH]]
 - [ ] After phase check, schedule a solo flight to the practice area 
 - [ ] After phase check, schedule a solo flight in the pattern
-- [ ] [[Part 91 Regulatory Review Assignment]]
 
 *Return to [[~ PPL Lesson Plan Outline|Table of Contents]]^*

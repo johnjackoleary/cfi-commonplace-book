@@ -15,7 +15,12 @@ aliases:
 > [!quote] From [[Aviation Weather Handbook]]
 > Structural icing degrades an aircraft’s performance. It destroys the smooth flow of air, increasing drag while decreasing the ability of the airfoil to create lift.^[The actual weight of ice on an airplane is insignificant when compared to the airflow disruption it causes.]
 
-Ice can form on any exposed surface, and different locations cause different issues. See [[Aircraft Icing]] for more details e.g. tail stalls.
+Ice can form on any exposed surface, and different locations cause different issues. 
+
+With the change in airfoil shape, there is an increased risk of stalls. Particularly dangerous a tailplane stalls and roll upset stalls. See [[Aircraft Icing]] for more details.
+
+> [!tip]
+> Consider disconnecting the [[Autopilot Systems and Usage|autopilot]] to avoid masking the need for increased trim.
 
 ## Types of Icing
 - [[Rime Ice]]
@@ -23,6 +28,7 @@ Ice can form on any exposed surface, and different locations cause different iss
 - [[Mixed Ice]]
 - [[SLD]]
 - [[Frost]]
+- [[Freezing Rain]]
 
 ## Accumulation Rates
 
@@ -44,7 +50,8 @@ A plane that is certified for [[FIKI]] can operate in up to moderate icing (foll
 | Severe    | De-icing/anti-icing equipment fails to reduce or control the hazard. Immediate flight diversion is necessary|                                                                                                                         |
 
 ## Categories of Aircraft Icing
-- Structural Icing: Icing on aircraft structures.
+- Structural Icing: Icing on aircraft structures
+	- Tailplane icing
 - Induction System Icing
 	- Air intake icing and alternative intake solutions
 	- [[How and Why Carburetor Ice Forms|Carburetor Icing]]
@@ -59,7 +66,9 @@ In general, any time^[This is really common advice, but Jack could not find a sp
 
 Certain fronts and atmospheric structures are more likely to cause icing conditions.
 
-Typically, ice only forms within a 2000'-3000' layer,^[From [Aircraft Icing: Everything You Ever Wanted to Know](https://www.youtube.com/watch?v=BNUekm12_xM)] so descending may help. (Climbing may also help, but also increases the risk of [[SLD]].) A key initial goal is to stop the accumulation.
+Typically, [[SLD]] ice only forms within a 2000'-3000' layer,^[From [Aircraft Icing: Everything You Ever Wanted to Know](https://www.youtube.com/watch?v=BNUekm12_xM), although other resources say ~4000'] so descending may help. (Climbing may also help, but also increases the risk of [[SLD]].) A key initial goal is to stop the accumulation.
+
+FInd image of band and send to Stella later
 
 > [!tip] The best course of action might be to turn around.
 
@@ -91,7 +100,10 @@ Aircraft certified for [[FIKI]] need to have specific tests completed. All equip
 - De-icers remove ice after formation
 	- Rubber boots
 	- Weeping wing^[Can also be considered anti-icing]
+		- Add pic for Stella!
 - You may be able to knock some ice from a constant-speed propeller by varying the pitch
+	- Heating leading edges
+- What does the airliners do? Ask Ed
 
 > [!youtube] Published by [[Air Safety Institute]]
 > ![](https://www.youtube.com/watch?v=J3GkaICxiPw)
@@ -106,6 +118,8 @@ Aircraft certified for [[FIKI]] need to have specific tests completed. All equip
 - [[How to Properly Use an Icing Forecast]]
 - [[How and Why Carburetor Ice Forms]]
 - [Aircraft Icing: Everything You Ever Wanted to Know](https://www.youtube.com/watch?v=BNUekm12_xM)
+- [Aviation Weather Guide: Icing](https://aviationweather.gov/outreach/AWC%20Icing%20Flyer%202025.pdf)
+- [Airframe icing (from AU)](https://www.bom.gov.au/aviation/data/education/icing.pdf)
 - From [[Air Safety Institute]]
 	- [Beyond Proficient | IFR Series: Avoiding Icing](https://www.youtube.com/watch?v=gOUkAq8oWy0)
 	- [[Trapped In Ice]]

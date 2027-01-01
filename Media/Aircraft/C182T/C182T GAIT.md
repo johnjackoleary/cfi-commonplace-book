@@ -2,7 +2,7 @@
 tags: [gait]
 ---
 
-| **C182T Gaits** v2.1.1                                  | **Flaps** | **Pitch** | **MP** | **RPM** |   **IAS (kts)**   | **VSI (fpm)** |
+| **C182T Gaits** v2.2                                    | **Flaps** | **Pitch** | **MP** | **RPM** |   **IAS (kts)**   | **VSI (fpm)** |
 | ------------------------------------------------------- |:---------:|:---------:|:------:|:-------:|:-----------------:|:-------------:|
 | <span class="gait-takeoff"></span>V<sub>R</sub>         |    10°    |           |  max   |  2400   |       50-60       |               |
 | <span class="gait-climb"></span>V<sub>X(20°)</sub>      |    20°    |           |  max   |  2400   |        58         |               |
@@ -12,7 +12,7 @@ tags: [gait]
 | <span class="gait-cruise"></span>Cruise - Normal        |    Up     |    1°     |  23"   |  2300   |        130        |               |
 | <span class="gait-cruise"></span>Cruise - Slow          |    Up     |    3°     |  16"   |  2300   |        90         |       0       |
 | <span class="gait-cruise"></span>Cruise - Descent       |    Up     |   -2.5°   |  17"   |  2300   |        120        |     -500      |
-| <span class="gait-approach"></span>Flaps 10° - 0° Level |    Up     |     0     |  15"   |   max   |        90         |       0       |
+| <span class="gait-approach"></span>Flaps 10° - 0° Level |    10°    |     0     |  15"   |   max   |        90         |       0       |
 | <span class="gait-approach"></span>Flaps 10° - 3° GP    |    10°    |   -2.5°   |  13"   |   max   |        90         |     -500      |
 | <span class="gait-approach"></span>Flaps 10° - 5° Dive  |    10°    |    -4°    |  9.5"  |   max   |        90         |     -800      |
 | <span class="gait-pattern"></span>Downwind              |    Up     |           |  16"   |         |        90         |       0       |

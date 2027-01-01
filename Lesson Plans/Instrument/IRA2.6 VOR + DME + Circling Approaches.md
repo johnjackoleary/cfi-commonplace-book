@@ -35,7 +35,8 @@ Ground 1.0 hr, Sim 2.0 hr
 	6. Loss of flight visibility or airport, execute missed 
 	7. Missed approach during circle-to-land procedure (AIM 5-4-21)
 	8. Personal minimums
-4. Common errors 
+4. [[Autopilot Systems and Usage|Autopilot]] use and VAPP mode
+5. Common errors 
 	1. Unstable approaches 
 	2. Failure to configure aircraft for approach and landing 
 	3. Failure to manage automation

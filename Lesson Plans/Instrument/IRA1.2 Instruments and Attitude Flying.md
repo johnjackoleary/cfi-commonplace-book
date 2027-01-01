@@ -9,11 +9,11 @@ Instrument flying, at its core, is attitude flying. Without visual references ou
 So, the instrument pilot must develop a habit of continuously scanning the instruments, while also multitasking to perform every other action required in flight. In this lesson, we'll review the instrument systems and pre-flight procedures you learned in [[PPL]] training, then we'll discuss several instrument scan techniques. The goal is for this scan to become second nature.
 
 **Pre-Lesson Reading/Homework:** [[~ IRA Pre-Lesson Reading]]
-**Builds On:** [[IRA1.1 Introduction and Roadmap]]
+**Builds On:** [[IRA1.1 Introduction and Roadmap]], [[PPL2.6 Aircraft Systems]]
 **Resources:** Flight Deck Poster/Diagram ([Sporty's](https://www.sportys.com/cessna-172r-cockpit-poster.html) or from [[Rectangular Scan.jpeg|IFH]])
 **Schedule:** Ground 1.0 hr, Sim/Flight 0.5 hr
 
-Depends on recall from PPL
+*Depends on recall from PPL
 
 > [!note] 
 > Can often be completed at the same time as [[IRA1.1 Introduction and Roadmap]].
@@ -51,7 +51,6 @@ Depends on recall from PPL
 	7. Technically Advanced Aircraft ([[Technically Advanced Aircraft|TAA]]) definition
 4. [[Transponder]] and altitude encoders ([[Radar|Surveillance Systems]])
 	1. Blind Encoder (cheaper, not integrated with altimeter) vs. Encoding Altimeter (transponder integrated with altimeter)
-		1. look into this more
 	2. Connected to static line
 	3. Mode A (squawk code + position) vs Mode C (squawk code + position + altitude)
 	4. OFF (no power), STBY (no interrogation responses), ON (responses in Mode A), ALT (responds in Mode C), GND

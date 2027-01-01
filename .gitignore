@@ -17,3 +17,4 @@ Thumbs.db
 
 # CFI Commonplace Book
 +*.md
+.obsidian/hotkeys.json
